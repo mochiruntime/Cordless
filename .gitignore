@@ -1,0 +1,16 @@
+## .NET / Visual Studio
+bin/
+obj/
+publish/
+*.user
+*.suo
+*.cache
+*.log
+.vs/
+.vscode/
+.idea/
+TestResults/
+*.trx
+*.coverage
+*.nupkg
+*.snupkg
